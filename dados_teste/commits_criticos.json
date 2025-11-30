@@ -1,0 +1,7002 @@
+[
+  {
+    "hash": "crit0-b65bd6d",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 0,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit1-04b58b4",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 1,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit2-8be6e82",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 2,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit3-f9588d3",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 3,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit4-5d4be1b",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 4,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit5-ccadca6",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 5,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit6-3736a83",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 6,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit7-0ced668",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 7,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit8-c89ea5e",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 8,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit9-4c4f9d8",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 9,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit10-ef73e00",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 10,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit11-5bf64d6",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 11,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit12-dfa30f0",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 12,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit13-3a9412d",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 13,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit14-db6ffff",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 14,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit15-69ede3e",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 15,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit16-722fea0",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 16,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit17-54f578b",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 17,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit18-31dca9e",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 18,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit19-87b6b99",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 19,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit20-e0be6d7",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 20,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit21-074ed76",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 21,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit22-1d27ba3",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 22,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit23-e89f6a2",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 23,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit24-9ba00b0",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 24,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit25-45a3886",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 25,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit26-048f6d7",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 26,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit27-5c123ec",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 27,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit28-61f7e59",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 28,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit29-37415a2",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 29,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit30-7784f6b",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 30,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit31-7e10841",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 31,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit32-c6467df",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 32,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit33-9048f52",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 33,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit34-d964d2f",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 34,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit35-81c72fe",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 35,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit36-460cbdc",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 36,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit37-096c7ce",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 37,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit38-348f7f8",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 38,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit39-8da630a",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 39,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit40-a6481a1",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 40,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit41-af742f5",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 41,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit42-e1193ae",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 42,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit43-3f3f846",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 43,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit44-e319e0b",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 44,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit45-cbb405d",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 45,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit46-01557a1",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 46,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit47-7efdff6",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 47,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit48-05fa358",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 48,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit49-95221d9",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 49,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit50-b0987f9",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 50,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit51-1e76955",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 51,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit52-1b631f4",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 52,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit53-6f6b756",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 53,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit54-e5cfba6",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 54,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit55-b7344fc",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 55,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit56-41b2563",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 56,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit57-9122d73",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 57,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit58-7195df8",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 58,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit59-448c585",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 59,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit60-232e3d0",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 60,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit61-bcfc984",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 61,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit62-218145d",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 62,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit63-179e048",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 63,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit64-115ed84",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 64,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit65-9943b66",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 65,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit66-6ebbd0c",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 66,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit67-8f8a3e3",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 67,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit68-6e1a5bf",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 68,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit69-2e3bffe",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 69,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit70-695c970",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 70,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit71-251d442",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 71,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit72-3ad8c0a",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 72,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit73-3a0aaa2",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 73,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit74-eda63d2",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 74,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit75-9b5168a",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 75,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit76-f86743a",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 76,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit77-ceca29b",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 77,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit78-c43bfb0",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 78,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit79-5811fe4",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 79,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit80-e8b8ff1",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 80,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit81-d7ed697",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 81,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit82-8f86f54",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 82,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit83-f1872fa",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 83,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit84-47b5321",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 84,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit85-794a4b3",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 85,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit86-47d44cd",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 86,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit87-c053bef",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 87,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit88-26025eb",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 88,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit89-f857905",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 89,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit90-fc42fde",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 90,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit91-78872ac",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 91,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit92-23696dd",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 92,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit93-91ded75",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 93,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit94-def5e1f",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 94,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit95-7dde920",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 95,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit96-c230a01",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 96,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit97-7a1923d",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 97,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit98-37311b3",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 98,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit99-73117a1",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 99,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit100-6a4dcfc",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 100,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit101-14ac0e0",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 101,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit102-fd3e0b0",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 102,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit103-403e18c",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 103,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit104-ea5c049",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 104,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit105-88117b6",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 105,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit106-5fd0d8a",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 106,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit107-3a9843d",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 107,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit108-e24190e",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 108,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit109-68d28ed",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 109,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit110-d234b2f",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 110,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit111-e3dcdf8",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 111,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit112-30a4e23",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 112,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit113-18fb8f4",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 113,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit114-f4dfd56",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 114,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit115-8477625",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 115,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit116-e1509d7",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 116,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit117-7daae4c",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 117,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit118-f21230e",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 118,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit119-16db910",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 119,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit120-f0197a0",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 120,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit121-7bb9995",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 121,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit122-aead616",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 122,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit123-6157b22",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 123,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit124-8fc06d0",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 124,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit125-c01bf82",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 125,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit126-adfdaab",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 126,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit127-8847e6d",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 127,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit128-80f2b65",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 128,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit129-3f2a2b0",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 129,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit130-0df2d34",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 130,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit131-347e19d",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 131,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit132-70153c9",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 132,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit133-18a76ac",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 133,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit134-1d81a24",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 134,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit135-a4bca68",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 135,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit136-9fea4d6",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 136,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit137-fbf0bcf",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 137,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit138-eb2c632",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 138,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit139-44ba7b6",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 139,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit140-055e337",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 140,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit141-4322c31",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 141,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit142-da6a765",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 142,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit143-25ccce6",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 143,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit144-28fb52f",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 144,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit145-de6247a",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 145,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit146-7c6b5ac",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 146,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit147-5d85d91",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 147,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit148-6f5a174",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 148,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit149-267e7a7",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 149,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit150-bf2d24b",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 150,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit151-db2a520",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 151,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit152-d21c6f3",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 152,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit153-dee5f84",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 153,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit154-264b905",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 154,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit155-c8e5a7c",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 155,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit156-ea6ad8c",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 156,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit157-459be24",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 157,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit158-f2f4426",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 158,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit159-9636764",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 159,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit160-1160a13",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 160,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit161-6e05ab3",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 161,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit162-9426fb1",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 162,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit163-430d8ab",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 163,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit164-e66062d",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 164,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit165-749b9e9",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 165,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit166-61be649",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 166,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit167-85a7fc5",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 167,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit168-453062b",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 168,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit169-4bbe72a",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 169,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit170-8cb1d20",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 170,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit171-081298d",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 171,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit172-d2a4be2",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 172,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit173-a4414ac",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 173,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit174-7ae1b31",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 174,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit175-46a44ad",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 175,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit176-292f100",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 176,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit177-f0fb497",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 177,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit178-a0c34c0",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 178,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit179-2b3a586",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 179,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit180-716d409",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 180,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit181-3748f15",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 181,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit182-c8ea99f",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 182,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit183-d9626e3",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 183,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit184-fadaad7",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 184,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit185-88c37fe",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 185,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit186-205c3b6",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 186,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit187-eb3ce85",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 187,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit188-94a8415",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 188,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit189-97b9c79",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 189,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit190-8a7c058",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 190,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit191-89051dd",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 191,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit192-962aa38",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 192,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit193-236054f",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 193,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit194-2dc99f0",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 194,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit195-354dca1",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 195,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit196-76ffb48",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 196,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit197-8b39ae4",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 197,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit198-e02eeac",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 198,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit199-988a6e2",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 199,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit200-9b3e11d",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 200,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit201-b5758e8",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 201,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit202-f049ec6",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 202,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit203-b5c7d11",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 203,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit204-87ad862",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 204,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit205-57a3191",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 205,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit206-07c8b1c",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 206,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit207-495299c",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 207,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit208-cae1602",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 208,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit209-e5ca381",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 209,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit210-a5d45e1",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 210,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit211-0c56348",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 211,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit212-a703901",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 212,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit213-53d935e",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 213,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit214-2f99de8",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 214,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit215-5b2e287",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 215,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit216-f12575e",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 216,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit217-3c14770",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 217,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit218-048a165",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 218,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit219-0a12a6d",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 219,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit220-2b0e143",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 220,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit221-87fd76c",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 221,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit222-13b5f42",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 222,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit223-79c92fe",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 223,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit224-8cb1a3a",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 224,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit225-c38b9b5",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 225,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit226-406d76b",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 226,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit227-53891ed",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 227,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit228-f3ae47e",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 228,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit229-56c8a86",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 229,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit230-7c18dd4",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 230,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit231-8564a44",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 231,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit232-8708212",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 232,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit233-2d20937",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 233,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit234-f6641b4",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 234,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit235-07516f4",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 235,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit236-b7d227e",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 236,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit237-f8fdd7e",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 237,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit238-b75c425",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 238,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit239-0d1f523",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 239,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit240-1e8a87e",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 240,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit241-d2b48e3",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 241,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit242-afeacc2",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 242,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit243-0f912a1",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 243,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit244-e9ef0e2",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 244,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit245-d2115d7",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 245,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit246-407319b",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 246,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit247-7623b28",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 247,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit248-b5dc400",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 248,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit249-7515903",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 249,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit250-e76c2a7",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 250,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit251-044e5ff",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 251,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit252-33fb9e2",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 252,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit253-c8373a6",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 253,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit254-e18292d",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 254,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit255-cfc78af",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 255,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit256-e1e673d",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 256,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit257-f045990",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 257,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit258-af86547",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 258,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit259-1d8ed49",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 259,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit260-7f38dcc",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 260,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit261-19380a6",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 261,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit262-0231702",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 262,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit263-e7382c3",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 263,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit264-686c80b",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 264,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit265-e7f2b2a",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 265,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit266-75ee83d",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 266,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit267-ce4e005",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 267,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit268-615be50",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 268,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit269-898a40f",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 269,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit270-77eb46b",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 270,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit271-1645054",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 271,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit272-e3964c8",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 272,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit273-79270de",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 273,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit274-de5ecb1",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 274,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit275-bbafee7",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 275,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit276-cdafa18",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 276,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit277-b583a4e",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 277,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit278-4067c10",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 278,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit279-960a720",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 279,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit280-0a8bad5",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 280,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit281-5691e2b",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 281,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit282-208fb55",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 282,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit283-8efb828",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 283,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit284-b5c4a10",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 284,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit285-ec616e5",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 285,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit286-4cdafcb",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 286,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit287-7c28e78",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 287,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit288-31b56d4",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 288,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit289-0ecfb38",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 289,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit290-dd23746",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 290,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit291-5b722f3",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 291,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit292-e4c0594",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 292,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit293-2305bf3",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 293,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit294-fcedade",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 294,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit295-a7a94d6",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 295,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit296-23bfadf",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 296,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit297-9cb31bc",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 297,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit298-6659256",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 298,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit299-bcd848f",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 299,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit300-12c3b2d",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 300,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit301-6e5e713",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 301,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit302-e0aaec8",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 302,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit303-d34b994",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 303,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit304-5d98166",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 304,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit305-fcc4ad0",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 305,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit306-52c6950",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 306,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit307-4443473",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 307,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit308-816d40f",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 308,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit309-2944a0a",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 309,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit310-1aa2fcc",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 310,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit311-1e2c78a",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 311,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit312-b1b436e",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 312,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit313-cd87067",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 313,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit314-4441105",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 314,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit315-27883de",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 315,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit316-aa27fcb",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 316,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit317-e7b3c43",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 317,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit318-af4475e",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 318,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit319-99b3fb4",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 319,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit320-0ed37f6",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 320,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit321-61c35d0",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 321,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit322-131fe3c",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 322,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit323-8a34ab5",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 323,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit324-6cc69a7",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 324,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit325-1c6022d",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 325,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit326-bf3b987",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 326,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit327-7adc349",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 327,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit328-3ed5ddf",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 328,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit329-444f915",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 329,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit330-606dfef",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 330,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit331-cdfd13f",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 331,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit332-ae32fb2",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 332,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit333-ad7d05b",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 333,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit334-8119807",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 334,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit335-25857aa",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 335,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit336-7651c68",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 336,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit337-cea59e0",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 337,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit338-a8d2c04",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 338,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit339-cf4b5f2",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 339,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit340-f19d11b",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 340,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit341-e94eb09",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 341,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit342-42c1804",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 342,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit343-e960e20",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 343,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit344-08e97a7",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 344,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit345-9d734d3",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 345,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit346-0432d12",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 346,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit347-7cd66c2",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 347,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit348-3a2d83a",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 348,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit349-095143f",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 349,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit350-d5e7092",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 350,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit351-1d01ecb",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 351,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit352-8326de4",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 352,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit353-f78fa69",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 353,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit354-de78918",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 354,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit355-7ab3f70",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 355,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit356-06357ed",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 356,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit357-174a0fb",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 357,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit358-90b1b42",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 358,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit359-9a568ca",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 359,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit360-6ffb3d4",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 360,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit361-4659f31",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 361,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit362-133b636",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 362,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit363-0a07576",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 363,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit364-2f706b0",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 364,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit365-c04203b",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 365,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit366-37bc6e4",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 366,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit367-efcb4a6",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 367,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit368-d6c5ae7",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 368,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit369-ac9dba8",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 369,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit370-0b47869",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 370,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit371-c0b8c53",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 371,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit372-d3e6bc6",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 372,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit373-8fd752e",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 373,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit374-84e0606",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 374,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit375-c6927b7",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 375,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit376-4ee0b70",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 376,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit377-328c1e6",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 377,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit378-fe05991",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 378,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit379-1d2c309",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 379,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit380-175707c",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 380,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit381-3eeceb7",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 381,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit382-ff5d73a",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 382,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit383-df1ef99",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 383,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit384-89c84fd",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 384,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit385-4e12d26",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 385,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit386-b1ac2ab",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 386,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit387-7aed3e3",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 387,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit388-fbb61b0",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 388,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit389-c73ce55",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 389,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit390-700ce81",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 390,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit391-c90fda0",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 391,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit392-3e0ab48",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 392,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit393-a9d37a2",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 393,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit394-b16169a",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 394,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit395-e933585",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 395,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit396-d935929",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 396,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit397-006b6f2",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 397,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit398-18704f9",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 398,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit399-76b5b67",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 399,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit400-99489f8",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 400,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit401-d52e6cb",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 401,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit402-5f98ee1",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 402,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit403-b8af214",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 403,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit404-52a6c5f",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 404,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit405-b0dd241",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 405,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit406-b63f5e4",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 406,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit407-d874068",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 407,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit408-404932f",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 408,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit409-7c4eb83",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 409,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit410-453c4ab",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 410,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit411-3f9571e",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 411,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit412-79a0718",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 412,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit413-411a015",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 413,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit414-27afe15",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 414,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit415-448f86a",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 415,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit416-60e6465",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 416,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit417-3f89a06",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 417,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit418-161dcc3",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 418,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit419-8e64248",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 419,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit420-845d07c",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 420,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit421-08b3911",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 421,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit422-ca268bf",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 422,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit423-ab05040",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 423,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit424-ba7fe69",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 424,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit425-eaec83e",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 425,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit426-8c6e884",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 426,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit427-d7bdc17",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 427,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit428-39a4ce8",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 428,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit429-6f1da8c",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 429,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit430-4faa6bc",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 430,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit431-6f5febe",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 431,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit432-2c41b66",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 432,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit433-7dbac0b",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 433,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit434-068c47c",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 434,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit435-bdb7bb8",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 435,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit436-337a6db",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 436,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit437-c151d19",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 437,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit438-49d7f26",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 438,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit439-935645d",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 439,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit440-1f89400",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 440,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit441-5546a7f",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 441,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit442-6fcfbd2",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 442,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit443-dbfcb40",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 443,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit444-4cae8fd",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 444,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit445-a92d4ca",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 445,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit446-0d6f484",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 446,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit447-de47ffe",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 447,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit448-639a211",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 448,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit449-918213b",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 449,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit450-a5db6a6",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 450,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit451-6968c62",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 451,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit452-3d41d14",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 452,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit453-070578c",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 453,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit454-2554e37",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 454,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit455-ebc381a",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 455,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit456-727432b",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 456,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit457-133e3ca",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 457,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit458-d0ffe6e",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 458,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit459-e72895f",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 459,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit460-585c7ee",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 460,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit461-21d702e",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 461,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit462-ab8876d",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 462,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit463-35126b9",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 463,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit464-bce7e8a",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 464,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit465-7011e5f",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 465,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit466-849ac14",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 466,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit467-34431d2",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 467,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit468-8a499b5",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 468,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit469-fe2bbbb",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 469,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit470-7b0c0a0",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 470,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit471-867e4e2",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 471,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit472-c61253b",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 472,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit473-721c83f",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 473,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit474-3f72686",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 474,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit475-f3419fa",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 475,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit476-bdf23d0",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 476,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit477-7fcc8e0",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 477,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit478-bb94595",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 478,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit479-1050c84",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 479,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit480-07a5a65",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 480,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit481-179b1fb",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 481,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit482-83ce4de",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 482,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit483-66f8339",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 483,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit484-9bf82c0",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 484,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit485-e20d4f6",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 485,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit486-9b3cc18",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 486,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit487-415ffdb",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 487,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit488-a21bafe",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 488,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit489-e355db3",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 489,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit490-efba2d4",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 490,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit491-dbcb94d",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 491,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit492-20cc08d",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 492,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit493-8cb7346",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em deploy",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 493,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit494-baf67f9",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 494,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit495-95ae8ed",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em build",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 495,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit496-f13ffb3",
+    "autor": "sistema",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 496,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit497-b72ccb3",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 497,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit498-798db91",
+    "autor": "bot",
+    "mensagem": "auto: atualização automática em database",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 498,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  },
+  {
+    "hash": "crit499-dfef553",
+    "autor": "ci-cd",
+    "mensagem": "auto: atualização automática em config",
+    "timestamp": "2024-01-15 10:00:00",
+    "ordemOriginal": 499,
+    "branch": "main",
+    "arquivosAlterados": [
+      "pom.xml",
+      "package.json",
+      "Dockerfile",
+      "config.properties"
+    ]
+  }
+]
